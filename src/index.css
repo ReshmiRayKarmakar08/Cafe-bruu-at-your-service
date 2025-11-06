@@ -1,0 +1,125 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Café Bruu Color Palette - Warm & Inviting */
+    --background: 35 25% 97%;
+    --foreground: 25 30% 15%;
+
+    --card: 30 30% 98%;
+    --card-foreground: 25 30% 15%;
+
+    --popover: 30 30% 98%;
+    --popover-foreground: 25 30% 15%;
+
+    /* Rich espresso brown for primary elements */
+    --primary: 25 45% 25%;
+    --primary-foreground: 35 25% 97%;
+
+    /* Warm caramel for secondary elements */
+    --secondary: 30 55% 85%;
+    --secondary-foreground: 25 45% 25%;
+
+    /* Soft muted tones */
+    --muted: 30 30% 92%;
+    --muted-foreground: 25 20% 45%;
+
+    /* Warm accent - coffee cream */
+    --accent: 35 70% 88%;
+    --accent-foreground: 25 45% 25%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 35 25% 97%;
+
+    --border: 30 30% 88%;
+    --input: 30 30% 88%;
+    --ring: 25 45% 25%;
+
+    --radius: 0.75rem;
+    
+    /* Custom café gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(30 55% 85%) 0%, hsl(35 70% 88%) 100%);
+    --gradient-warm: linear-gradient(180deg, hsl(30 30% 98%) 0%, hsl(35 25% 97%) 100%);
+    
+    /* Smooth transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark mode - Cozy evening café vibes */
+    --background: 25 30% 12%;
+    --foreground: 35 25% 97%;
+
+    --card: 25 25% 15%;
+    --card-foreground: 35 25% 97%;
+
+    --popover: 25 25% 15%;
+    --popover-foreground: 35 25% 97%;
+
+    --primary: 35 70% 88%;
+    --primary-foreground: 25 30% 12%;
+
+    --secondary: 25 35% 22%;
+    --secondary-foreground: 35 25% 97%;
+
+    --muted: 25 25% 20%;
+    --muted-foreground: 30 15% 65%;
+
+    --accent: 30 55% 85%;
+    --accent-foreground: 25 30% 12%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 35 25% 97%;
+
+    --border: 25 25% 20%;
+    --input: 25 25% 20%;
+    --ring: 35 70% 88%;
+    
+    --gradient-hero: linear-gradient(135deg, hsl(25 35% 22%) 0%, hsl(25 25% 15%) 100%);
+    --gradient-warm: linear-gradient(180deg, hsl(25 25% 15%) 0%, hsl(25 30% 12%) 100%);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-inter;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-playfair;
+  }
+}
